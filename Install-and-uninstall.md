@@ -11,7 +11,7 @@ finex installs for your Windows account only, so there's no administrator prompt
 
 ## Upgrade
 
-Run the newer MSI. It skips the folder questions, installs into the same folder and keeps all your data.
+Run the newer MSI. It skips the folder questions, installs into the same folder and keeps all your data. A newer version may change your ledger so older versions can't open it, as v0.3.0 does. To be able to go back, close finex and copy `finex.db` (and `finex.db-wal`, if it's there) first.
 
 ## Uninstall
 

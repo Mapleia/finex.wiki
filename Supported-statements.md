@@ -1,7 +1,8 @@
 | Bank | Statement | File |
 |---|---|---|
 | RBC | Visa statements | PDF |
-| RBC | Chequing downloads | QBO |
+| RBC | Chequing and savings statements | PDF |
+| RBC | Chequing downloads (use these or the PDFs for any given days, not both) | QBO |
 | Simplii Financial | Chequing and savings statements | PDF |
 | Simplii Financial | Visa statements | PDF |
 | American Express | Card statements | PDF |
